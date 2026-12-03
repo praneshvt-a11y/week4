@@ -1,0 +1,56 @@
+{
+  "metrics": {
+    "r2": 0.9358,
+    "mae_lakhs": 8.11,
+    "rmse_lakhs": 10.62,
+    "train_rows": 1193,
+    "test_rows": 299
+  },
+  "ranges": {
+    "area_sqft": [
+      400.0,
+      2393.0,
+      1246.5
+    ],
+    "bedrooms": [
+      1.0,
+      6.0,
+      3.0
+    ],
+    "bathrooms": [
+      1.0,
+      5.0,
+      2.0
+    ],
+    "age_years": [
+      0.0,
+      34.0,
+      18.0
+    ],
+    "floor": [
+      0.0,
+      19.0,
+      9.0
+    ],
+    "parking": [
+      0.0,
+      2.0,
+      1.0
+    ],
+    "distance_to_center_km": [
+      0.5,
+      40.0,
+      6.5
+    ],
+    "amenities_score": [
+      0.0,
+      10.0,
+      5.0
+    ],
+    "city_tier": [
+      1.0,
+      3.0,
+      2.0
+    ]
+  }
+}
